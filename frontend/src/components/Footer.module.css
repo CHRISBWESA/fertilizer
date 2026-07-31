@@ -1,0 +1,88 @@
+.footer {
+  background: var(--green-dark);
+  color: rgba(255,255,255,.75);
+  margin-top: auto;
+}
+
+.inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 28px 24px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  min-width: 220px;
+}
+
+.brandIcon {
+  width: 42px;
+  height: 42px;
+  background: rgba(255,255,255,.12);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.brandIcon svg { width: 22px; height: 22px; }
+
+.brandName {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--white);
+}
+
+.brandTagline {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,.55);
+}
+
+.features {
+  display: flex;
+  gap: 28px;
+  flex: 1;
+  justify-content: center;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  color: rgba(255,255,255,.7);
+}
+
+.featureIcon {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+}
+
+.featureIcon svg { width: 18px; height: 18px; }
+
+.copy {
+  text-align: right;
+  font-size: 0.8rem;
+  color: rgba(255,255,255,.45);
+  flex: 1;
+  min-width: 160px;
+}
+
+@media (max-width: 640px) {
+  .inner { flex-direction: column; text-align: center; gap: 20px; }
+  .copy { text-align: center; }
+  .features { flex-wrap: wrap; justify-content: center; gap: 16px; }
+}

@@ -1,0 +1,225 @@
+.page { flex: 1; }
+
+.header {
+  background: linear-gradient(135deg, var(--green-dark) 0%, var(--green-mid) 100%);
+  padding: 36px 24px;
+}
+
+.headerInner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.headerIcon {
+  width: 56px;
+  height: 56px;
+  background: rgba(255,255,255,.15);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.headerIcon svg { width: 28px; height: 28px; }
+
+.title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--white);
+  margin-bottom: 6px;
+}
+
+.subtitle { color: rgba(255,255,255,.72); font-size: 0.95rem; }
+
+.badge {
+  margin-left: auto;
+  background: var(--accent);
+  color: var(--white);
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 4px 14px;
+  border-radius: 99px;
+  flex-shrink: 0;
+}
+
+/* ── Content ── */
+.content {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 32px 24px 48px;
+}
+
+/* ── Empty ── */
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px;
+  gap: 14px;
+  text-align: center;
+}
+
+.emptyIcon { width: 72px; height: 72px; opacity: .85; }
+
+.emptyTitle {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--gray-700);
+}
+
+.emptyText {
+  font-size: 0.9rem;
+  color: var(--gray-400);
+  max-width: 320px;
+  line-height: 1.55;
+}
+
+.goBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 22px;
+  background: var(--green-dark);
+  color: var(--white);
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 6px;
+  transition: background .2s;
+}
+
+.goBtn:hover { background: var(--green-mid); }
+.goBtn svg { width: 18px; height: 18px; }
+
+/* ── List ── */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.card {
+  background: var(--white);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 24px;
+  align-items: center;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow .2s, transform .15s;
+}
+
+.card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}
+
+/* Left */
+.cardLeft {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.fertBadge {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.fertBadge svg { width: 36px; height: 36px; }
+
+.fertName {
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+}
+
+.fertFormula {
+  font-size: 0.82rem;
+  color: var(--gray-600);
+  font-weight: 500;
+}
+
+.fertGroup {
+  font-size: 0.78rem;
+  color: var(--gray-400);
+  margin-top: 2px;
+}
+
+/* Mid */
+.cardMid { display: flex; flex-direction: column; gap: 12px; }
+
+.npkRow { display: flex; gap: 10px; flex-wrap: wrap; }
+
+.npkChip {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: var(--gray-50);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-sm);
+  padding: 5px 10px;
+  font-size: 0.82rem;
+}
+
+.npkLabel { font-weight: 800; color: var(--gray-700); }
+.npkPpm   { color: var(--gray-600); }
+
+.npkLevel {
+  padding: 1px 8px;
+  border-radius: 99px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.rateRow { display: flex; align-items: center; gap: 10px; }
+
+.rateLabel {
+  font-size: 0.8rem;
+  color: var(--gray-400);
+}
+
+.rateVal {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--gray-800);
+}
+
+/* Right */
+.cardRight {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.confWrap { display: flex; align-items: center; gap: 8px; }
+.confLabel { font-size: 0.8rem; color: var(--gray-400); }
+.confVal   { font-size: 1.1rem; font-weight: 800; }
+
+.timestamp {
+  font-size: 0.78rem;
+  color: var(--gray-400);
+}
+
+@media (max-width: 768px) {
+  .card {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .cardRight { align-items: flex-start; }
+}
